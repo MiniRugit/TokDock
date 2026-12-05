@@ -1,0 +1,35 @@
+TokDock — Third-Party Notices & Attributions
+License: GNU General Public License v3.0 or later (GPL-3.0-or-later)
+
+TokDock is a local-first AI Resource Manager. No AGPL-3.0 code is included in this repository.
+
+Third-Party Datasets & Reference Projects (MIT Licensed)
+------------------------------------------------------
+1. LiteLLM Model Pricing & Context Window Dataset (BerriAI/litellm)
+   - License: MIT (outside litellm/enterprise/)
+   - Used for: Model pricing rates & context window metadata (schema-validated & cached locally).
+
+2. Models.dev API (sst/models.dev)
+   - License: MIT
+   - Used for: Model capability metadata & pricing gap-filling.
+
+3. ccusage (ccusage/ccusage)
+   - License: MIT
+   - Used for: Pricing resolution rules, cost modes (auto/calculate/display), and Antigravity protobuf schema reference.
+
+4. tokstat (thiga-co/tokstat)
+   - License: MIT
+   - Used for: Pure wire-format protobuf field mapping for local Antigravity conversation DBs.
+
+5. OpenUsage (inspireui/openusage-app) & CodexBar (steipete/CodexBar)
+   - License: MIT
+   - Used for: Layered snapshot architecture, multi-account OAuth & provider patterns.
+
+6. tokscale CLI (junhoyeo/tokscale — MIT CLI portion only; ZERO AGPL-3.0 web app code)
+   - License: MIT (CLI)
+   - Used for: Local client scan-location reference and Codex .jsonl.zst benchmark comparison.
+
+7. shadcn/ui (shadcn-ui/ui) and ReUI Free (keenthemes/reui)
+   - License: MIT
+   - Used for: UI primitives from shadcn/ui and the public ReUI Badge, Alert, Frame, and Data Grid.
+   - License copies: licenses/shadcn-ui-LICENSE and licenses/ReUI-LICENSE.
